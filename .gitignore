@@ -1,3 +1,6 @@
 login.json
 api.log
 __pycache__/
+api_v2.log
+login_alice_v2.json
+login_alice.json
