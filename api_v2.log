@@ -1,0 +1,12 @@
+ * Serving Flask app 'app_v2'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [23/Dec/2026 02:51:37] "[31m[1mPOST /login HTTP/1.0[0m" 401 -
+127.0.0.1 - - [23/Dec/2026 02:51:54] "[31m[1mPOST /login HTTP/1.0[0m" 401 -
+127.0.0.1 - - [23/Dec/2026 02:51:55] "POST /login HTTP/1.0" 200 -
+127.0.0.1 - - [23/Dec/2026 02:51:55] "GET /users/1 HTTP/1.0" 200 -
+127.0.0.1 - - [23/Dec/2026 02:51:55] "[31m[1mGET /users/2 HTTP/1.0[0m" 401 -
+127.0.0.1 - - [23/Dec/2026 02:53:02] "POST /login HTTP/1.0" 200 -
+127.0.0.1 - - [23/Dec/2026 02:53:02] "GET /users/1 HTTP/1.0" 200 -
